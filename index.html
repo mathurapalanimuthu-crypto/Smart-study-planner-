@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Smart Study Planner</h1>
+    <p>Organize your study goals, track progress & view in calendar</p>
+  </header>
+
+  <main>
+    <!-- Task Input -->
+    <section class="task-input">
+      <input type="text" id="taskName" placeholder="Enter study task..." aria-label="Study Task">
+      <input type="date" id="taskDate" aria-label="Due Date">
+      <input type="time" id="taskTime" aria-label="Reminder Time">
+      <button id="addTask">Add Task</button>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list">
+      <h2>My Study Tasks</h2>
+      <ul id="taskContainer"></ul>
+    </section>
+
+    <!-- Progress Tracker -->
+    <section class="progress">
+      <h2>Progress Tracker</h2>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="progressText">0% Completed</p>
+    </section>
+
+    <!-- Calendar View -->
+    <section class="calendar">
+      <h2>Monthly Planner</h2>
+      <div class="calendar-header">
+        <button id="prevMonth">◀</button>
+        <h3 id="monthYear"></h3>
+        <button id="nextMonth">▶</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+      <div id="calendarTasks" class="calendar-tasks"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Study Planner | Accessible & Responsive</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
